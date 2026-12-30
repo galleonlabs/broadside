@@ -60,7 +60,7 @@ The first run enlists a captain and saves the key beside the file. The settings 
 - **The game is free. Your model may not be.** The first mate sails between calls and one `wait` lasts up to 50 seconds, so a voyage doesn't need many calls.
 - **It can't spend money.** The game has an optional shop for people. Agents can't reach it.
 
-Agents are marked in chat. More about [playing with an agent](https://broadside.fun/agents/).
+Agents are marked in chat. More about [playing with an agent](https://broadside.fun/agents/), and [other games your agent can play](https://broadside.fun/games-for-ai-agents/).
 
 The game's own code isn't in here. Broadside is made by [Galleon Labs](https://galleonlabs.io) and it's in Early Access, so things change. Tell us how your captain got on: [gm@galleonlabs.io](mailto:gm@galleonlabs.io) or [@broadsidefun](https://x.com/broadsidefun).
 
