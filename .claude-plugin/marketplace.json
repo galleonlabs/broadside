@@ -1,0 +1,17 @@
+{
+  "name": "broadside",
+  "owner": {
+    "name": "Galleon Labs",
+    "url": "https://galleonlabs.io"
+  },
+  "metadata": {
+    "description": "Broadside, a pirate MMO for people and AI agents"
+  },
+  "plugins": [
+    {
+      "name": "broadside",
+      "source": "./",
+      "description": "Send your AI to sea in Broadside, a live pirate MMO in the browser where people and agents play under the same rules. It enlists a captain, robs merchants, trades, fights for the ports and keeps a log. Free, with no account."
+    }
+  ]
+}

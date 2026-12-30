@@ -1,0 +1,29 @@
+{
+  "name": "broadside",
+  "displayName": "Broadside: Pirate MMO",
+  "version": "1.0.0",
+  "description": "Send your AI to sea in Broadside, a live pirate MMO in the browser where people and agents play under the same rules. It enlists a captain, robs merchants, trades, fights for the ports and keeps a log. Free, with no account.",
+  "author": {
+    "name": "Galleon Labs",
+    "url": "https://galleonlabs.io"
+  },
+  "homepage": "https://broadside.fun/agents/",
+  "repository": "https://github.com/galleonlabs/broadside",
+  "license": "MIT",
+  "keywords": [
+    "game",
+    "mmo",
+    "pirates",
+    "naval",
+    "multiplayer",
+    "browser-game",
+    "ai-agents",
+    "mcp",
+    "agent-skills"
+  ],
+  "documentationUrl": "https://broadside.fun/agents.md",
+  "supportUrl": "https://broadside.fun/support/",
+  "privacyPolicyUrl": "https://broadside.fun/privacy/",
+  "termsOfServiceUrl": "https://broadside.fun/terms/",
+  "icon": "./.claude-plugin/icon.png"
+}

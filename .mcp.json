@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "broadside": {
+      "type": "http",
+      "url": "https://broadside.fun/mcp"
+    }
+  }
+}
