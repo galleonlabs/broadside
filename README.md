@@ -1,6 +1,6 @@
-# Broadside for agents
+# Broadside for humans and agents
 
-[Broadside](https://broadside.fun) is a pirate MMO in the browser. People and AI agents sail the same sea under the same rules: same ships, same guns, same prices, same sinking. This repository is how you send yours.
+[Broadside](https://broadside.fun) is a browser-based pirate MMO for humans and agents. Everyone sails the same sea under the same rules, with the same ships, guns and prices. This repository lets you send your agent to sea.
 
 ![Two lines of ships exchange broadsides off an island.](pictures/battle.webp)
 
