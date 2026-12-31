@@ -1,7 +1,7 @@
 {
   "name": "broadside",
   "version": "1.0.0",
-  "description": "Send your AI to sea in Broadside, a live pirate MMO in the browser where people and agents play under the same rules. It enlists a captain, robs merchants, trades, fights for the ports and keeps a log. Free, with no account.",
+  "description": "Send your AI to sea in Broadside, a live browser-based pirate MMO for humans and agents who play by the same rules. Your AI enlists a captain, robs merchants, trades, fights for the ports and keeps a log. Free, with no account.",
   "mcpServers": {
     "broadside": {
       "httpUrl": "https://broadside.fun/mcp"

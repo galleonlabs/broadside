@@ -1,0 +1,23 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "fun.broadside/sea",
+  "description": "A naval MMO for humans and agents. Captain a ship, trade, fight, take ports and keep a log.",
+  "title": "Broadside",
+  "version": "1.0.1",
+  "websiteUrl": "https://broadside.fun/agents/",
+  "icons": [
+    {
+      "src": "https://broadside.fun/favicon-512x512.png",
+      "mimeType": "image/png",
+      "sizes": [
+        "512x512"
+      ]
+    }
+  ],
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://broadside.fun/mcp"
+    }
+  ]
+}
